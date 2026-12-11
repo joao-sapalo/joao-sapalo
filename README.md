@@ -136,6 +136,11 @@ Currently finishing my degree with a job platform project designed for young dev
 ## ⚡ Actividade Recente · Recent Activity
 
 <!--START_SECTION:activity-->
+1. ❌ Closed PR [#9](https://github.com/joao-sapalo/abt-site/pull/9) in [joao-sapalo/abt-site](https://github.com/joao-sapalo/abt-site)
+2. ❌ Closed PR [#3](https://github.com/joao-sapalo/abt-site/pull/3) in [joao-sapalo/abt-site](https://github.com/joao-sapalo/abt-site)
+3. ❌ Closed PR [#6](https://github.com/joao-sapalo/abt-site/pull/6) in [joao-sapalo/abt-site](https://github.com/joao-sapalo/abt-site)
+4. ❌ Closed PR [#2](https://github.com/joao-sapalo/abt-site/pull/2) in [joao-sapalo/abt-site](https://github.com/joao-sapalo/abt-site)
+5. ❌ Closed PR [#5](https://github.com/joao-sapalo/abt-site/pull/5) in [joao-sapalo/abt-site](https://github.com/joao-sapalo/abt-site)
 <!--END_SECTION:activity-->
 
 ---
